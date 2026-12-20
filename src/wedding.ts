@@ -1,6 +1,6 @@
 /** Couple names: the single source for both the invitation and the admin page. */
-export const BRIDE_NAME = "Gayantha";
-export const GROOM_NAME = "Thathsara";
+export const BRIDE_NAME = "Thathsara";
+export const GROOM_NAME = "Gayantha";
 
 /**
  * Prefix options. `code` is what the link carries (?t=family) so the invitation
