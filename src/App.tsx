@@ -921,8 +921,8 @@ export default function WeddingInvitation() {
                   {/* RSVP phone contacts */}
                   <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-12">
                     {[
-                      { name: BRIDE_NAME, phone: "071 360 8499", tel: "+94713608499" },
-                      { name: GROOM_NAME, phone: "071 059 0960", tel: "+94710590960" },
+                      { name: GROOM_NAME, phone: "071 360 8499", tel: "+94713608499" },
+                      { name: BRIDE_NAME, phone: "071 059 0960", tel: "+94710590960" },
                     ].map((contact) => (
                       <a key={contact.tel} href={`tel:${contact.tel}`} className="flex flex-col items-center gap-1 group">
                         <span className="font-playball text-2xl text-theme-200">{contact.name}</span>
